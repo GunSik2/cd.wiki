@@ -8,9 +8,9 @@ Upload the releases
 * `$ bosh upload release https://github.com/concourse/concourse/releases/download/v0.65.1/garden-linux-0.307.0.tgz`
 
 Configure & Deploy
-* configure manifest 
-** [Guide doc](http://concourse.ci/deploying-concourse.html#bosh-properties) 
-** [bosh-lite](https://github.com/concourse/concourse/blob/master/manifests/bosh-lite.yml)
-** [openstack](https://github.com/GunSik2/cd/wiki/concourse-openstack.yml) 
+* configure manifest : 
+[Guide doc](http://concourse.ci/deploying-concourse.html#bosh-properties) 
+[bosh-lite](https://github.com/concourse/concourse/blob/master/manifests/bosh-lite.yml)
+[openstack](https://github.com/GunSik2/cd/wiki/concourse-openstack.yml) 
 * `$ bosh deployment path/to/manifest.yml`
 * `$ bosh deploy`
