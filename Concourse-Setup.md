@@ -30,30 +30,31 @@ Test
 * Save target
 <pre>$ fly save-target tutorial --api http://address:8080
 </pre>
-* Run task
-<pre>$ fly -t tutorial execute -c task_hello.yml
+* Run task 
+```
+$ fly -t tutorial execute -c task_hello.yml
 $ cat task_hello.yml
-'---
+---
 platform: linux
 image: docker:///busybox
 run:
   path: echo
   args: [hello world]
-</pre>
-
+```
 * Run job
-<pre>$ fly -t tutorial configure -c job_hello.yml --paused=false p_job_hello
+```
+$ fly -t tutorial configure -c job_hello.yml --paused=false p_job_hello
 $ cat job_hello.yml
-'----
+----
 jobs:
-'- name: job-hello
+- name: job-hello
   public: true
   plan:
-  '- task: hello
+  - task: hello
     config:
       platform: linux
       image: docker:///busybox
       run:
         path: echo
         args: [hello world]
-</pre>
+```
