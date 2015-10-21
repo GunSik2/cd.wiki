@@ -19,14 +19,14 @@ $ bosh deployment path/to/manifest.yml
 $ bosh deploy
 </pre>
 
-**Fly CLI Install **
+**Fly CLI Install**
 * [Tutorial](https://github.com/starkandwayne/concourse-tutorial)
 * Open web browser and download "fly" : http://address:8080/
 <pre>sudo chmod 0755 /usr/local/bin/fly
 sudo mv fly /usr/local/bin/
 </pre>
 
-**Test **
+**Test**
 * Save target
 <pre>$ fly save-target tutorial --api http://address:8080
 </pre>
