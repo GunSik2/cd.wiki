@@ -1,7 +1,7 @@
-Setting up the infrastructure
+**Setting up the infrastructure**
 * assume openstack is installed
 
-Upload the releases
+**Upload the releases**
 * [latest release] (https://github.com/concourse/concourse/releases/latest)
 <pre>
 $ bosh upload stemcell https://bosh.io/d/stemcells/bosh-aws-xen-hvm-ubuntu-trusty-go_agent
@@ -9,7 +9,7 @@ $ bosh upload release https://github.com/concourse/concourse/releases/download/v
 $ bosh upload release https://github.com/concourse/concourse/releases/download/v0.65.1/garden-linux-0.307.0.tgz
 </pre>
 
-Configure & Deploy
+**Configure & Deploy**
 * configure manifest : 
 [Guide](http://concourse.ci/deploying-concourse.html#bosh-properties) 
 [bosh-lite](https://github.com/concourse/concourse/blob/master/manifests/bosh-lite.yml)
@@ -19,14 +19,14 @@ $ bosh deployment path/to/manifest.yml
 $ bosh deploy
 </pre>
 
-Fly CLI Install 
+**Fly CLI Install **
 * [Tutorial](https://github.com/starkandwayne/concourse-tutorial)
 * Open web browser and download "fly" : http://address:8080/
 <pre>sudo chmod 0755 /usr/local/bin/fly
 sudo mv fly /usr/local/bin/
 </pre>
 
-Test 
+**Test **
 * Save target
 <pre>$ fly save-target tutorial --api http://address:8080
 </pre>
