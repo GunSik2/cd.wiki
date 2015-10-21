@@ -9,7 +9,7 @@ Upload the releases
 
 Configure & Deploy
 * configure manifest : 
-[Guide doc](http://concourse.ci/deploying-concourse.html#bosh-properties) 
+[Guide](http://concourse.ci/deploying-concourse.html#bosh-properties) 
 [bosh-lite](https://github.com/concourse/concourse/blob/master/manifests/bosh-lite.yml)
 [openstack](https://github.com/GunSik2/cd/wiki/concourse-openstack.yml) 
 * `$ bosh deployment path/to/manifest.yml`
