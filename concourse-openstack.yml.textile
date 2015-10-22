@@ -14,21 +14,21 @@ networks:
   - name: floating
     type: vip
     cloud_properties:
-      net_id: 111555b6-d973-46cb-bb6d-1a87430f0b18   <-- change
+      net_id: 111555b6-d973-46cb-bb6d-1a87430f0b18   #<-- change
       security_groups: [bosh_director]
 
   - name: concourse
     type: manual
     subnets:
-    - range: 192.168.3.0/24    <-- change
-      reserved: [192.168.3.2 - 192.168.3.10]    <-- change
-      gateway: 192.168.3.1    <-- change
+    - range: 192.168.3.0/24    #<-- change
+      reserved: [192.168.3.2 - 192.168.3.10]    #<-- change
+      gateway: 192.168.3.1    #<-- change
       static:
-        - &discovery_static_ip 192.168.3.21    <-- change
-        - 192.168.3.22 - 192.168.3.24    <-- change
+        - &discovery_static_ip 192.168.3.21    #<-- change
+        - 192.168.3.22 - 192.168.3.24    #<-- change
       dns: [8.8.8.8]
       cloud_properties:
-        net_id: 111555b6-d973-46cb-bb6d-1a87430f0b18   <-- change
+        net_id: 111555b6-d973-46cb-bb6d-1a87430f0b18   #<-- change
         security_groups: [bosh_director]
 
 
@@ -56,10 +56,10 @@ jobs:
       - {release: concourse, name: tsa}
     networks:
       - name: concourse
-        static_ips: 192.168.3.22     <-- change
+        static_ips: 192.168.3.22     #<-- change
         default: [dns, gateway]
       - name: floating
-        static_ips: PUBLIC_FLOATING_IP     <-- change
+        static_ips: PUBLIC_FLOATING_IP     #<-- change
     #persistent_disk: 1024 # for consul
     properties:
       atc:
