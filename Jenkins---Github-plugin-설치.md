@@ -10,4 +10,7 @@ Github ssh key 등록
 - 주의) jenkins 계정으로 ssh key를 생성함
 
 Github Jenkins webhook 설정
-- http://thepracticalsysadmin.com/setting-up-a-github-webhook-in-jenkins/ 
+- http://thepracticalsysadmin.com/setting-up-a-github-webhook-in-jenkins/
+
+Jenkins Console Color 설정
+- https://wiki.jenkins-ci.org/display/JENKINS/AnsiColor+Plugin 
