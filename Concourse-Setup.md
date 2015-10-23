@@ -10,8 +10,11 @@ $ bosh upload release https://github.com/concourse/concourse/releases/download/v
 </pre>
 
 **Configure & Deploy**
-* configure manifest : 
+* manifest guide: 
 [Guide](http://concourse.ci/deploying-concourse.html#bosh-properties) 
+[Garden-Linux-spec](https://github.com/cloudfoundry-incubator/garden-linux-release/blob/7da51a1f0ade37a2e46d41bf657380a193f11aba/jobs/garden/spec)
+
+* manifest sample : 
 [bosh-lite](https://github.com/concourse/concourse/blob/master/manifests/bosh-lite.yml)
 [openstack](https://github.com/GunSik2/cd/wiki/concourse-openstack.yml) 
 <pre>
