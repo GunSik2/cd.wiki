@@ -14,3 +14,7 @@ Github Jenkins webhook 설정
 
 Jenkins Console Color 설정
 - https://wiki.jenkins-ci.org/display/JENKINS/AnsiColor+Plugin 
+
+Jenkins Pipeline 설정
+- http://kthan.tistory.com/150
+
