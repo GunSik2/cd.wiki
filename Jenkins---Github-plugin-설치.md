@@ -12,9 +12,12 @@ Github ssh key 등록
 Github Jenkins webhook 설정
 - http://thepracticalsysadmin.com/setting-up-a-github-webhook-in-jenkins/
 
-Jenkins Console Color 설정
+Plugin: Jenkins Console Color 설정
 - https://wiki.jenkins-ci.org/display/JENKINS/AnsiColor+Plugin 
 
-Jenkins Pipeline 설정
+Plugin: Jenkins Pipeline 설정
 - http://kthan.tistory.com/150
+
+Plugin: Build Graph View 설정
+- http://www.bogotobogo.com/DevOps/Jenkins/Jenkins_Build_Pipeline_Dependency_Graph_Plugin.php
 
