@@ -2,7 +2,7 @@
 Jenkin 설치
 - http://pkg.jenkins-ci.org/debian/
 
-Jenkin 설정
+Plugin: Git & Github Plugin 설정
 - http://knoc720.blogspot.kr/2014/09/jenkins-github.html
 
 Github ssh key 등록
